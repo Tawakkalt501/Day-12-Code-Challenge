@@ -1,0 +1,86 @@
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: #F4EFF8;
+    color: hsl(255, 22%, 18%);
+}
+
+header {
+    background-color: #7e53af;
+    padding: 10px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+nav li {
+    font-family: "Poppins", sans-serif;
+    list-style: none;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+    color: purple;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+p {
+    font-family: "Poppins", sans-serif;
+    color: #292438;
+}
+
+nav a {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#intro {
+    padding: 15px;
+    background-image: url(images/light\ theme\ img.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#skills {
+    background-color: hsl(211, 60%, 86%);
+    padding: 2rem;
+}
+#goals {
+    background-color: #d7e4f2;
+    padding: 2rem;
+}
+
+footer {
+    padding: 2rem;
+    background-color: #292438;
+}
+
+footer a {
+    color: hsl(48, 100%, 93%);
+    background-color: #292438;
+    text-decoration: none;
+}
+
+td {
+    padding: 20px;
+}
+table caption {
+    text-transform: uppercase;
+    color: #800080;
+}
+
+label, textarea {
+    font-size: 1.25rem;
+    color: #800080;
+}
